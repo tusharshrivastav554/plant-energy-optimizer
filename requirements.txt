@@ -1,0 +1,28 @@
+# Core data & numerics
+pandas>=2.0
+numpy>=1.26
+pyarrow>=15.0
+scipy>=1.13
+
+# Machine learning & explainability
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.0
+torch>=2.2
+shap>=0.45
+
+# Experiment tracking & validation
+mlflow>=2.12
+pandera>=0.19
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# Datasets & RData conversion
+ucimlrepo>=0.0.6
+pyreadr>=0.5
+
+# Jupyter notebooks
+ipykernel>=6.0
+notebook>=7.0
