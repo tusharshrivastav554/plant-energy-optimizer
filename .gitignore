@@ -1,0 +1,29 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# MLflow tracking artifacts & local SQLite DB
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Large Tennessee Eastman datasets (GitHub 100 MB limit; see src/data/download.py & convert_te_rdata.py)
+data/raw/te/
+data/processed/te_features.parquet
