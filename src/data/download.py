@@ -35,33 +35,17 @@ def download_steel():
 
 
 def download_te():
-    """Instructions for Reinartz / Rieth Tennessee Eastman dataset."""
+    """Print the steps for preparing the Rieth forecast data."""
     te_dir = RAW_DIR / "te"
     te_dir.mkdir(parents=True, exist_ok=True)
 
-    print("=" * 60)
-    print("Tennessee Eastman Dataset — Manual Download Required")
-    print("=" * 60)
-    print()
-    print("OPTION A — Reinartz Extended TE (recommended for L2/L3):")
-    print("  Paper: 'An extended Tennessee Eastman simulation dataset'")
-    print("  DOI:   https://doi.org/10.1016/j.compchemeng.2021.107441")
-    print("  → Download supplementary data from the publisher page")
-    print(f"  → Place files in: {te_dir}/")
-    print()
-    print("OPTION B — Rieth et al. Harvard Dataverse (fallback):")
-    print("  URL:   https://dataverse.harvard.edu/dataset.xhtml")
-    print("         ?persistentId=doi:10.7910/DVN/6C3JR1")
-    print("  Files: TEP_FaultFree_Training.RData + TEP_FaultFree_Testing.RData")
-    print("  → Convert .RData to CSV using R:")
-    print("         library(readr)")
-    print("         load('TEP_FaultFree_Training.RData')")
-    print("         write_csv(fault_free_description, 'fault_free_training.csv')")
-    print(f"  → Place CSV files in: {te_dir}/")
-    print()
-    print("Expected file names (notebook will auto-detect):")
-    print("  fault_free_training.csv")
-    print("  fault_free_testing.csv")
+    print("Download the two fault-free files from Harvard Dataverse:")
+    print("  https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6C3JR1")
+    print("  TEP_FaultFree_Training.RData")
+    print("  TEP_FaultFree_Testing.RData")
+    print(f"Save them to {te_dir}, then run:")
+    print("  python -m src.data.convert_te_rdata")
+    print("The What-If Advisor and Optimizer use separate generated runs. See the README quick start.")
 
 
 if __name__ == "__main__":

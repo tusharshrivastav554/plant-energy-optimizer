@@ -10,6 +10,9 @@ build/
 dist/
 .pytest_cache/
 .ruff_cache/
+.env
+.env.*
+!.env.example
 
 # Jupyter & IDEs
 .ipynb_checkpoints/
@@ -27,3 +30,7 @@ mlflow.db-*
 # Large Tennessee Eastman datasets (GitHub 100 MB limit; see src/data/download.py & convert_te_rdata.py)
 data/raw/te/
 data/processed/te_features.parquet
+
+# Local dataset and experiment bundles
+/data.zip
+/mlflow_optional_files.zip

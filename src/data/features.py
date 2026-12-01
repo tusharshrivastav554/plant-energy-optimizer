@@ -11,7 +11,7 @@ TE_VARIABLE_NAMES = {
         "A Feed (stream 1)",       # 1
         "D Feed (stream 2)",       # 2
         "E Feed (stream 3)",       # 3
-        "Total feed (stream 4)",   # 4
+        "A and C feed (stream 4)", # 4
         "Recycle flow (stream 8)", # 5
         "Reactor feed rate",       # 6
         "Reactor pressure",        # 7
@@ -36,30 +36,30 @@ TE_VARIABLE_NAMES = {
         "Component D (stream 6)",  # 26
         "Component E (stream 6)",  # 27
         "Component F (stream 6)",  # 28
-        "Component D (stream 9)",  # 29
-        "Component E (stream 9)",  # 30
-        "Component F (stream 9)",  # 31
-        "Component G (stream 9)",  # 32
-        "Component H (stream 9)",  # 33
-        "Component D (stream 11)", # 34
-        "Component E (stream 11)", # 35
-        "Component F (stream 11)", # 36
-        "Component G (stream 11)", # 37
-        "Component H (stream 11)", # 38
-        "D Feed flow (stream 1)",  # 39
-        "E Feed flow (stream 2)",  # 40
-        "A Feed flow (stream 3)",  # 41
+        "Component A in purge",    # 29
+        "Component B in purge",    # 30
+        "Component C in purge",    # 31
+        "Component D in purge",    # 32
+        "Component E in purge",    # 33
+        "Component F in purge",    # 34
+        "Component G in purge",    # 35
+        "Component H in purge",    # 36
+        "Component D in product",  # 37
+        "Component E in product",  # 38
+        "Component F in product",  # 39
+        "Component G in product",  # 40
+        "Component H in product",  # 41
     ], start=1)},
     **{f"XMV_{i}": name for i, name in enumerate([
         "D feed flow valve",       # 1
         "E feed flow valve",       # 2
         "A feed flow valve",       # 3
-        "Total feed flow valve",   # 4
+        "A and C feed flow valve", # 4
         "Compressor recycle valve",# 5
         "Purge valve",             # 6
         "Separator liquid valve",  # 7
         "Stripper liquid valve",   # 8
-        "Stripper steam valve",    # 9  ← cooling proxy
+        "Stripper steam valve",    # 9  ← steam proxy
         "Reactor CW flow valve",   # 10 ← cooling proxy
         "Condenser CW flow valve", # 11 ← cooling proxy
     ], start=1)},
